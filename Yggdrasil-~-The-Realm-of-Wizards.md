@@ -1,6 +1,4 @@
-# Yggdrasil
-
-Yggdrasil is a **randomized scenario-based game** designed for playing with friends on a server. <br>
+**Yggdrasil **is a **randomized scenario-based game** designed for playing with friends on a server. <br>
 The idea behind the game is to change several basic mechanisms of the game, such as **battles**, **game progression**, and **player enhancements**. <br>
 
 ***
