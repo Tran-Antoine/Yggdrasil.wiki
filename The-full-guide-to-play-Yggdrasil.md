@@ -4,11 +4,11 @@ As citizens of the Yggdrasil world, every player is to be taught the secrets of 
 ***
 
 ### The basics of spellcasting
-In every wizard's inventory, 5 items can be found. One is called the Spell Caster item. The others are merely representations of the 4 natural elements, known as **Fire**, **Water**, **Air**, and **Earth**. <br>
-A spell is nothing more than the materialization of a sequence of elements. For instance, the spell launching a fireball in a direction can be created from a sequence of 1 **Fire**, followed by 1 **Earth**. <br>
+In every wizard's inventory, 5 critical items can be found. One is called the Spell Caster item. The others are mere representations of the 4 natural elements, known as **Fire**, **Water**, **Air**, and **Earth**. <br>
+A spell is nothing more than the materialization of a sequence of elements. For instance, the spell launching a fireball in a direction can be created from a sequence made of 1 **Fire** attribute, followed by 1 **Earth**. <br>
 - To add elements in a sequence, left-click on one of the 4 items
 - To cast a spell, right-click on the Spell Caster item
-- Whenever the Spell Caster item is used, the sequence is reset
+⚠️ Whenever the Spell Caster item is used, the sequence is instantly reset
 
 **Misconstructed sequences can not be modified.** If because of your lack of experience you happen to add the wrong element in your sequence, you have to reset it by casting the spell from your current sequence. Beware! If your misconstructed sequence matches another spell, the latter will be cast.
 ***
