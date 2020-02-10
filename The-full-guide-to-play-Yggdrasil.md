@@ -37,6 +37,8 @@ When talking about magic enhancement, what exactly is meant by the term "magic"?
 - Discovery of artifacts <br>
 
 As a rookie wizard, some of these aspects are yet to be discovered. However, you should already be rather familiar with spells and spell tiers. <br>
+
 We still haven't mentioned **mana** yet. Mana is the standard term for **magical energy**. In fact, using a spell costs mana. The more powerful the spell, the more expensive manawise the spell. Also, a third form spell will be more expensive than a second form spell, itself more expensive than a first form spell. Every wizard has a mana gauge, and every gauge has a maximal capacity. In other words, the greater your mana gauge, the more spells you can cast. Additionally, mana regenerates with time. Regeneration speed is also something that can be improved. <br>
 Following the same logic, each player has a life bar, indicating how many life points can be lost before the player definitely loses one life. Contrary to the mana bar, life can not be regenerated through time. However, healing spells exist to restore it. <br>
+
 Artifacts are objects that can be stored in any wizard's inventory. Each artifact has passive and/or active effects. Passive effects are effects that **don't** have any **direct** application. They include damaging bonuses for offensive spells, better mana, regeneration, better speed or jumping abilities, and so on. Active effects are effects that **do** have one or several **direct** applications. They mostly include `fast spell casting` (the fact of casting a spell simply by interacting with the artifact, without composing any sequence) and other effects that are similar to spells, except that they don't exist as such.
