@@ -1,6 +1,7 @@
 As citizens of the Yggdrasil world, every player is to be taught the secrets of learning magic. The learning process of this ancestor art boils down to 3 elements.
 
 ## Step 1: Spellcasting
+***
 
 ### The basics of spellcasting
 In every wizard's inventory, 5 items can be found. One is called the Spell Caster item. The others are merely representations of the 4 natural elements, known as **Fire**, **Water**, **Air**, and **Earth**. <br>
@@ -10,7 +11,7 @@ A spell is nothing more than the materialization of a sequence of elements. For 
 - Whenever the Spell Caster item is used, the sequence is reset
 
 **Misconstructed sequences can not be modified.** If because of your lack of experience you happen to add the wrong element in your sequence, you have to reset it by casting the spell from your current sequence. Beware! If your misconstructed sequence matches another spell, the latter will be cast.
-
+***
 ### For more experienced wizards: Different levels of spells
 Unsurprisingly, if two wizards with different levels of magic power and experience happen to cast a common spell, the outcome will differ. The main reason for that is called **spell evolution**. In fact, every single spell has not less than 7 levels (more commonly called `tiers`). When acquired, the tier of a spell is always `1`. Casting the spell repeatedly against enemies is a way to enhance a spell to reach the next tier, but we'll leave that part for the `magic enhancement` section. <br>
 Along with tiers, each spell has 3 different forms. The first form groups the tiers 1, 2, and 3. The second form groups the tiers 4 and 5, and the last form groups the last two tiers, 6 and 7. <br>
@@ -20,3 +21,19 @@ Along with tiers, each spell has 3 different forms. The first form groups the ti
 - To cast the second form of a spell, one must materialize **double** the sequence and the tier 4 **must** have been achieved by the wizard. Following the same logic as for the first form, a tier 5 second form will be stronger than a tier 4 one, but it makes no difference if the wizard has achieved level 5, or any other level above. <br>
 
 - Finally, to cast the third and last form of a spell, one must materialize **triple** the sequence and the tier 6 **must** have been achieved by the wizard. The rest of the logic is exactly the same, even though 7 is the maximal tier that can be reached.
+
+## Step 2: Magic enhancement
+***
+
+### The different aspects of magic enhancement
+When talking about magic enhancement, what exactly is meant by the term "magic"? Well, magic enhancement refers to everything that makes you a more powerful wizard, including:
+- Discovery of new spells
+- Enhancement of already achieved spells through spell tiers
+- Increasement of a Wizard's maximal mana
+- Increasement of a Wizard's maximal life
+- Increasement of a Wizard's mana regeneration
+- Discovery of artifacts
+As a rookie wizard, some of these aspects are yet to be discovered. However, you should already be rather familiar with spells and spell tiers. <br>
+We still haven't mentioned **mana** yet. Mana is the standard term for **magical energy**. In fact, using a spell costs mana. The more powerful the spell, the more expensive manawise the spell. Also, a third form spell will be more expensive than a second form spell, itself more expensive than a first form spell. Every wizard has a mana gauge, and every gauge has a maximal capacity. In other words, the greater your mana gauge, the more spells you can cast. Additionally, mana regenerates with time. Regeneration speed is also something that can be improved. <br>
+Following the same logic, each player has a life bar, indicating how many life points can be lost before the player definitely loses one life. Contrary to the mana bar, life can not be regenerated through time. However, healing spells exist to restore it. <br>
+Artifacts are objects that can be stored in any wizard's inventory. Each artifact has passive and/or active effects. Passive effects are effects that **don't** have any **direct** application. They include damaging bonuses for offensive spells, better mana, regeneration, better speed or jumping abilities, and so on. Active effects are effects that **do** have one or several **direct** applications. They mostly include `fast spell casting` (the fact of casting a spell simply by interacting with the artifact, without composing any sequence) and other effects that are similar to spells, except that they don't exist as such.
