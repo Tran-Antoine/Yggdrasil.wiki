@@ -22,6 +22,8 @@ Along with tiers, each spell has 3 different forms. The first form groups the ti
 
 - Finally, to cast the third and last form of a spell, one must materialize **triple** the sequence and the tier 6 **must** have been achieved by the wizard. The rest of the logic is exactly the same, even though 7 is the maximal tier that can be reached.
 
+// TODO : Add an "instant launch VS storable spell" section
+
 ## Step 2: Magic enhancement
 ***
 
