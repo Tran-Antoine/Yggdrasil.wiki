@@ -1,5 +1,5 @@
-As citizens of the Yggdrasil world, all players are to be taught the secrets of magic. If you've just spawned in and know nothing about that appealing yet strange world, now is the perfect time to broaden your horizons and learn how to properly deploy your magical powers. <br>
-Well, the learning process of this ancestor art boils down to 3 elements.
+As citizens of the Yggdrasil world, all players are to be taught the secrets of magic. If you've just entered Yggdrasil and know nothing about that appealing yet strange world, now should be the perfect time to broaden your horizons and learn how to properly deploy your magical powers. <br>
+The learning process of this ancestor art boils down to 3 elements.
 
 ## Step 1: Spellcasting
 ***
