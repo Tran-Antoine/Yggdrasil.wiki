@@ -5,7 +5,7 @@ In a nutshell, the learning process of this ancestor art boils down to 3 element
 ***
 
 ### The basics of spellcasting
-In every wizard's inventory, 5 critical items can be found. One is called the Spell Caster item. The others are mere representations of the 4 natural elements, known as **Fire**, **Water**, **Air**, and **Earth**. <br>
+In every wizard's inventory, 5 essential items can be found. One is called the Spell Caster item. The others are mere representations of the 4 natural elements, known as **Fire**, **Water**, **Air**, and **Earth**. <br>
 A spell is nothing more than the materialization of a sequence of elements. For instance, the spell launching a fireball in a direction can be created from a sequence made of 1 **Fire** attribute, followed by 1 **Earth**. <br>
 - To add elements in a sequence, left-click on one of the 4 items
 - To cast a spell, right-click on the Spell Caster item
