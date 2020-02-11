@@ -44,10 +44,20 @@ We still haven't mentioned **mana** yet. Mana is the standard term for **magical
 Following the same logic, each player has a life bar, indicating how many life points can be lost before the player definitely loses one life. Contrary to the mana bar, life can not be regenerated through time. However, healing spells exist to restore it. <br>
 
 Artifacts are objects that can be stored in any wizard's inventory. Each artifact has passive and/or active effects. Passive effects are effects that **don't** have any **direct** application. They include damaging bonuses for offensive spells, better mana regeneration, better speed or jumping abilities, and so on. Active effects are effects that **do** have one or several **direct** applications. They mostly include `fast spell casting` (the fact of casting a spell simply by interacting with the artifact, without composing any sequence) and other effects that are similar to spells, except that they don't exist as such.
-
-### Discovery and enhancement of spells
 ***
+### Discovery and enhancement of spells
+
 Now that you master the theory of spells, you might be interested in knowing how to actually discover and increase the power of your spells. Well, a single word summarize it all: **runes**. <br>
 Runes are single use items that instantly enhance one or several defined spells. A wizard can only obtain runes whose effet apply to spells he currently owns. <br>
-Some runes, though significantly rarer, contain a new spell that the wizard immediately acquires.
-However, they're not the only way for a player to learn new spells. NPCs also play a big role in the development process of every wizard. 
+Some runes, though significantly rarer, contain a new spell that the wizard immediately acquires when he uses it. Such runes, when acquired, turn into the form of **grimoires**. <br>
+However, they're not the only way for a player to learn new spells. NPCs also play a big role in the development process of every wizard. But that'll be explained in details later, let's first look at how one can acquire runes.
+***
+### The reward System
+
+When a monster is defeated, a quest finished or a dungeon completed, the wizard gets rewarded. Most of the time, he can choose between several rewards. They include:
+
+- instant heal or mana gain
+- magic orbs (items that increase either the capacity of the mana gauge or its regeneration speed) 
+- random runes (runes whose effet can not be see unless the player chooses it. They can turn into grimoires)
+- defined runes (runes whose effet is displayed)
+- potions
