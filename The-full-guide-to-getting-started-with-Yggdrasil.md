@@ -1,5 +1,5 @@
-As citizens of the Yggdrasil world, all players are to be taught the secrets of magic. If you've just shown up and know nothing about that appealing yet strange world, now should be the perfect time to broaden your horizons and learn how to properly deploy your magical powers. <br>
-The learning process of this ancestor art boils down to 3 elements.
+As citizens of the Yggdrasil world, all players are to be taught the secrets of magic. If you've just shown up and know nothing about that appealing yet strange world, well now should be the perfect time to broaden your horizons and learn how to properly deploy your magical powers! <br>
+In a nutshell, the learning process of this ancestor art boils down to 3 elements.
 
 ## Step 1: Spellcasting
 ***
@@ -43,4 +43,11 @@ As a rookie wizard, some of these aspects are yet to be discovered. However, you
 We still haven't mentioned **mana** yet. Mana is the standard term for **magical energy**. In fact, using a spell costs mana. The more powerful the spell, the more expensive manawise the spell. Also, a third form spell will be more expensive than a second form spell, itself more expensive than a first form spell. Every wizard has a mana gauge, and every gauge has a maximal capacity. In other words, the greater your mana gauge, the more spells you can cast. Additionally, mana regenerates with time. Regeneration speed is also something that can be improved. <br>
 Following the same logic, each player has a life bar, indicating how many life points can be lost before the player definitely loses one life. Contrary to the mana bar, life can not be regenerated through time. However, healing spells exist to restore it. <br>
 
-Artifacts are objects that can be stored in any wizard's inventory. Each artifact has passive and/or active effects. Passive effects are effects that **don't** have any **direct** application. They include damaging bonuses for offensive spells, better mana, regeneration, better speed or jumping abilities, and so on. Active effects are effects that **do** have one or several **direct** applications. They mostly include `fast spell casting` (the fact of casting a spell simply by interacting with the artifact, without composing any sequence) and other effects that are similar to spells, except that they don't exist as such.
+Artifacts are objects that can be stored in any wizard's inventory. Each artifact has passive and/or active effects. Passive effects are effects that **don't** have any **direct** application. They include damaging bonuses for offensive spells, better mana regeneration, better speed or jumping abilities, and so on. Active effects are effects that **do** have one or several **direct** applications. They mostly include `fast spell casting` (the fact of casting a spell simply by interacting with the artifact, without composing any sequence) and other effects that are similar to spells, except that they don't exist as such.
+
+### Discovery and enhancement of spells
+***
+Now that you master the theory of spells, you might be interested in knowing how to actually discover and increase the power of your spells. Well, a single word summarize it all: **runes**. <br>
+Runes are single use items that instantly enhance one or several defined spells. A wizard can only obtain runes whose effet apply to spells he currently owns. <br>
+Some runes, though significantly rarer, contain a new spell that the wizard immediately acquires.
+However, they're not the only way for a player to learn new spells. NPCs also play a big role in the development process of every wizard. 
