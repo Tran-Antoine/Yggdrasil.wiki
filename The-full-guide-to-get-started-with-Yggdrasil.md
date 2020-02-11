@@ -11,7 +11,7 @@ A spell is nothing more than the materialization of a sequence of elements. For 
 
 ⚠️ Whenever the Spell Caster item is used, the sequence is instantly reset
 
-**Misconstructed sequences can not be modified.** If because of your lack of experience you happen to add the wrong element in your sequence, you have to reset it by casting the spell from your current sequence. Beware! If your misconstructed sequence matches another spell, the latter will be cast.
+**Misconstructed sequences can not be modified.** If because of your lack of experience you happen to add the wrong element to your sequence, you have to reset it by casting the spell from your current sequence. Beware! If your misconstructed sequence matches another spell, the latter will be cast.
 ***
 ### For more experienced wizards: Different levels of spells
 Unsurprisingly, if two wizards with different levels of magic power and experience happen to cast a common spell, the outcome will differ. The main reason for that is called **spell evolution**. In fact, every single spell has not less than 7 levels (more commonly called `tiers`). When acquired, the tier of a spell is always `1`. Casting the spell repeatedly against enemies is a way to enhance a spell to reach the next tier, but we'll leave that part for the `magic enhancement` section. <br>
