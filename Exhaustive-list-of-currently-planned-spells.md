@@ -1,6 +1,14 @@
-### Fireball
+## Fireball
 
-Launches fireball(s) in a specific direction, that is where the player looks at. <br>
+Launches explosive fireball(s) in a specific direction being where the player looks at. <br>
+
+**Main attribute: Fire** <br>
+
+**Base sequence:** <br>
+| Fire | Earth |
+|  --- |  ---  |
+
+**Tiers:** <br>
 | Tier  | Effect        |
 |:-----:| ------------- |
 | 1     | One fireball is thrown, its direction matches where the caster looks |
@@ -11,4 +19,4 @@ Launches fireball(s) in a specific direction, that is where the player looks at.
 | 6     | The spell is storable and contains 2 charges
 | 7     | The spell is storable and contains 3 charges
 
-#### Status: Done
+**Status: Done**
