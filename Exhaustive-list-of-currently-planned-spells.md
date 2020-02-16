@@ -114,7 +114,7 @@ Creates a tower made of dirt and grass. Depending on the level of the spell, the
 
 ## Burning tornado
 
-Creates a "tornado" of dire that moves relatively quickly in a specific direction, being where the player looks at. <br>
+Creates a "tornado" of fire that moves relatively quickly in a specific direction, being where the player looks at. <br>
 The tornado should basically be a bunch of gravityless falling blocks of fire grouped together, with a given velocity <br>
 
 **Main attribute:** Fire <br>
