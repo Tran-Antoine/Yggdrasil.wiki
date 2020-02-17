@@ -166,3 +166,29 @@ A specific area explodes after a brief countdown. The explosion creates a "steam
 
 **Status: Not done**
 ***
+
+## Water prison
+
+A specific area spherical in shape gets completely filled with water after a certain delay. All entities present in the area are significantly slowed down, to the point where even with the area being about 5 blocks radius, they'll end up losing a significant amount of life points if their only solution to escape is to move upwards to find air to breathe. The water should not flow, meaning that the sphere of water should remain intact. A couple of seconds after the prison is empty (when no entity is present inside), it disappears. <br>
+
+**Main attribute:** Water <br>
+**Aiming spell:** Yes <br>
+**Base sequence:** To be determined
+
+**Tiers:** To be determined, but should include: size of the prison, slowness given to targetted entities, and one tier should add a current effect, propulsing the trapped entities in random directions inside the sphere.
+
+**Status: Not done**
+***
+
+## Water wall
+
+Builds a wall of water in a specific location, slowing down projectiles and enemies trying to go through it. Depending on the tier, the spell might also allow the caster to "climb" the water wall. <br>
+
+**Main attribute:** Water <br>
+**Aiming spell:** Can be <br>
+**Base sequence:** To be determined
+
+**Tiers:** To be determined, but should include: size of the wall (width and height), ability to slow down projectiles, and one tier should allow the caster to "climb" the wall quickly.
+
+**Status: Not done**
+***
