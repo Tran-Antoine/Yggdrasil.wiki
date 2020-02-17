@@ -38,3 +38,17 @@ Here is where the generic `T` is important. Most of the time, SpellCreationData 
 ```java
 public class MyLauncher implements SpellLauncher<MyLauncher>
 ```
+
+### The SpellLauncher class
+
+Eventually, the SpellLauncher class is where all comes together. This is exclusively where the spell logic is to be written, involving summoning the entities, placing the blocks, creating particles, and so on. Obviously, it's also where properties previously set should be retrieved and used in the logic. <br>
+To get a property, use the following code:
+```java
+MyProperty property = data.getPropertyMap().getProperty("propertyName", MyProperty.class);
+```
+Null is returned if the property was not set. If you're unsure whether the property has been defined or not, you can use the following:
+```java
+MyProperty property = data.getPropertyMap().getOrDefault("propertyName", new MyProperty());
+```
+
+One important aspect that has not been mentioned yet is the `position` property. You've certainly noticed that the Spellcaster item is a bow, and that some spells actually require the caster to throw an arrow to determine the location where the spell is to be summoned. That location is defined through an existing property named `position`, and corresponds to a Vector3d object. If the spell does not require any aiming, it's value is null.
