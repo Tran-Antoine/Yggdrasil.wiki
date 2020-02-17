@@ -18,11 +18,22 @@ Concretely, how does one define properties ? Well, the SpellTier interface conta
 ```java
 void definePreLaunchProperties(Player, SpellCreationData<T>)
 ```
-We'll come back to the generic parameter later on. For now, what interests us is the SpellCreationData object itself. Note that the player who casts the spell is also given as a parameter, in case the tier is to define properties according to the player instance at the moment of the creation of the spell. However, **beware**: do not rely on any data from the player object that is likely to change, such as `location`, `velocity`, `health` and so on. The main reason for that is that the spell **might not be launched at the moment the tier defines properties**. Typically, if the spell is storable, casting it will only create a physical representation of the spell (an ItemStack, that is), and the player might use the spell later on, even though the properties are already defined for a while. <br>
+`T` is defined at the class level, that is: `SpellCreationData<T extends SpellLauncher>, but we'll come back to that generic parameter later on. For now, what interests us is the SpellCreationData object itself. Note that the player who casts the spell is also given as a parameter, in case the tier is to define properties according to the player instance at the moment of the creation of the spell. However, **beware**: do not rely on any data from the player object that is likely to change, such as `location`, `velocity`, `health` and so on. The main reason for that is that the spell **might not be launched at the moment the tier defines properties**. Typically, if the spell is storable, casting it will only create a physical representation of the spell (an ItemStack, that is), and the player might use the spell later on, even though the properties are already defined for a while. <br>
 
 ### The SpellCreationData class
 
 More to the point, how do we actually set properties ? The answer is within the SpellCreationData object itself. <br>
 The latter handles a PropertyMap, that can be used to **set** and **retrieve** various data, linked with a name. For instance, most of the fireball spell tiers define an explosion radius. To do this, we add a "radius" property to the map, as following:
 ```java
-data.setProperty()
+data.setProperty("radius", 2);
+```
+Since the tiers define properties orderly, if the tier `x` sets radius to `2`, and then the following resets it to `3`, the resulting value for the `radius` property will be `3`. <br>
+
+On the other hand, actions can also be added to the data object. The latter contains two lists of `BiConsumer<Player, T>`, one for the actions to perform **before** launching the spell, the other for the actions to perform **after** launching the spell. <br>
+Here is where the generic `T` is important. Most of the time, SpellCreationData objects **can be let untyped**, which means that `T` represents whatever `SpellLauncher`. In other case, often when adding **post actions**, the developer might need a specific type of launcher, in order to access its specific methods for instance. In that case:
+- The Spell must specify the type of launcher through its generic parameter
+- The SpellTiers involved must specify the type of launcher through its generic parameter
+- The SpellLauncher in question must also specify the type of launcher, being itself. The outcome for that particular implementation should look like:
+```java
+public class MyLauncher implements SpellLauncher<MyLauncher>
+```
