@@ -192,3 +192,17 @@ Builds a wall of water in a specific location, slowing down projectiles and enem
 
 **Status: Not done**
 ***
+
+## Flying rock
+
+Throws a rock made of several falling blocks of stone in a specific direction. The entities caught by the rock mid-air are drifted away, pushed by the rock. 
+
+**Main attribute:** Water <br>
+**Aiming spell:** Can be <br>
+**Base sequence:** To be determined <br>
+**Cancelled spells type:** Advanced movement spells <br>
+
+**Tiers:** To be determined
+
+**Status: In progress**
+***
