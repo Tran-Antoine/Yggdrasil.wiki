@@ -12,7 +12,7 @@ A spell is nothing more than the materialization of a sequence of elements. For 
 
 ⚠️ Whenever the Spell Caster item is used, the sequence is instantly reset
 
-**Misconstructed sequences can not be modified.** If because of your lack of experience you happen to add the wrong element to your sequence, you have to reset it by casting the spell from your current sequence. Beware! If your misconstructed sequence matches another spell, the latter will be cast.
+**Misconstructed sequences can not be modified.** If because of your lack of experience you happen to add the wrong element to your sequence, you have to reset it by casting the spell from your current sequence. Beware! If your misconstructed sequence matches another spell, the latter will be cast, since Yggdrasil has no way to know whether you want to discard the spell or to launch it.
 ***
 ### For more experienced wizards: Different levels of spells
 Unsurprisingly, if two wizards with different levels of magic power and experience happen to cast a common spell, the outcome will differ. The main reason for that is called **spell evolution**. In fact, every single spell has not less than 7 levels (more commonly called `tiers`). When acquired, the tier of a spell is always `1`. Casting the spell repeatedly against enemies is a way to enhance a spell to reach the next tier, but we'll leave that part for the `magic enhancement` section. <br>
@@ -29,6 +29,18 @@ Along with tiers, each spell has 3 different forms. The first form groups the ti
 Initially, when a spell is materialized from a sequence, the effect applies instantly. However, in a battle where you have very little time to react to your opponent's offensive spells, it might be useful to be able to create a spell and use it later, without having to recompose the sequence again. <br>
 Well, that is precisely the particularity of some spell tiers. When they're required, the prevent the spell from being instantly launched and create a 'clickable' version of the spell (an ItemStack, that is) which is automatically added to the player's inventory. Under a certain delay, the spell can be launched whenever the caster wishes simply by right-clicking on the item. <br>
 Some tiers can even provide several 'charges' of the spell, which allows the player to launch the same spell several times.
+
+### High level spells & Ultimate spells
+
+Until now, we've only covered one particular kind of spell, being the 'regular' ones. In reality, 3 kinds of spell exist: the basic ones, with which should already be rather familiar, but also the high-level ones and the ultimate ones. <br>
+Fundamentally, these 3 types of spells only have one difference: the number of tiers and forms. <br>
+As you know already, basic spells have 7 tiers and 3 forms. Their basic sequence's length is usually 2 or 3. 
+
+High-level spells only have 4 tiers and 2 forms. Their basic sequence's length is usually between 4 and 6, but since they only have 4 tiers, the tier 1-3 spells don't exist. That implies that first-form high-level spells can require up to a 12 element length sequence, whereas second-form high-level spells can require up to an 18 element length sequence!
+
+Eventually, ultimate spells only have 1 tier and 1 form. Their sequence's length varies between 25 and 30. These numbers must surely sound extravagant, but the outcome is worth it: ultimate spells are likely to be sufficient to kill a single enemy. However, they're dangerous to use for two reasons:
+1. Not only are they extremely costly in terms of elements, but they'll also shorten your life of one half once successfully cast
+2. In order to successfully cast an ultimate spell, the player can **not** use any magical item while composing the sequence. For instance, if the player uses the instant health item while being midway through finishing the sequence, the latter will be **invalidated** once materialized.
 
 ## Step 2: Magic enhancement
 ***
