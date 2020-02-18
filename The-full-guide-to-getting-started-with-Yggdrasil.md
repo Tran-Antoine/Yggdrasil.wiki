@@ -14,6 +14,7 @@ A spell is nothing more than the materialization of a sequence of elements. For 
 
 **Misconstructed sequences can not be modified.** If because of your lack of experience you happen to add the wrong element to your sequence, you have to reset it by casting the spell from your current sequence. Beware! If your misconstructed sequence matches another spell, the latter will be cast, since Yggdrasil has no way to know whether you want to discard the spell or to launch it.
 ***
+
 ### For more experienced wizards: Different levels of spells
 Unsurprisingly, if two wizards with different levels of magic power and experience happen to cast a common spell, the outcome will differ. The main reason for that is called **spell evolution**. In fact, every single spell has not less than 7 levels (more commonly called `tiers`). When acquired, the tier of a spell is always `1`. Casting the spell repeatedly against enemies is a way to enhance a spell to reach the next tier, but we'll leave that part for the `magic enhancement` section. <br>
 Along with tiers, each spell has 3 different forms. The first form groups the tiers 1, 2, and 3. The second form groups the tiers 4 and 5, and the last form groups the last two tiers, 6 and 7. <br>
@@ -36,17 +37,18 @@ Until now, we've only covered one particular kind of spell, being the 'regular' 
 Fundamentally, these 3 types of spells only have one difference: the number of tiers and forms. <br>
 As you know already, basic spells have 7 tiers and 3 forms. Their basic sequence's length is usually 2 or 3. 
 
-High-level spells only have 4 tiers and 2 forms. Their basic sequence's length is usually between 4 and 6, but since they only have 4 tiers, the tier 1-3 spells don't exist. That implies that first-form high-level spells can require up to a 12 element length sequence, whereas second-form high-level spells can require up to an 18 element length sequence!
+**High-level spells** only have 4 tiers and 2 forms. Their basic sequence's length is usually between 4 and 6, but since they only have 4 tiers, the tier 1-3 spells don't exist. That implies that first-form high-level spells can require up to a 12 element length sequence, whereas second-form high-level spells can require up to an 18 element length sequence!
 
-Eventually, ultimate spells only have 1 tier and 1 form. Their sequence's length varies between 25 and 30. These numbers must surely sound extravagant, but the outcome is worth it: ultimate spells are likely to be sufficient to kill a single enemy. However, they're dangerous to use for two reasons:
+Eventually, **ultimate spells** only have 1 tier and 1 form. Their sequence's length varies between 25 and 30. These numbers must surely sound extravagant, but the outcome is worth it: ultimate spells are likely to be sufficient to kill a single enemy. However, they're dangerous to use for three reasons:
 1. Not only are they extremely costly in terms of elements, but they'll also shorten your life of one half once successfully cast
 2. In order to successfully cast an ultimate spell, the player can **not** use any magical item while composing the sequence. For instance, if the player uses the instant health item while being midway through finishing the sequence, the latter will be **invalidated** once materialized.
-
+3. They're immensely expensive in terms of mana. Mana is a topic that might still be unknown to you for now, but don't worry, it will be fully covered in the next section.
+ 
 ## Step 2: Magic enhancement
 ***
 
 ### The different aspects of magic enhancement
-When talking about magic enhancement, what exactly is meant by the term "magic"? Well, magic enhancement refers to everything that makes you a more powerful wizard, including:
+When talking about `magic enhancement`, what exactly is meant by that? Well, magic enhancement refers to everything that makes you a more powerful wizard, including:
 - Discovery of new spells
 - Enhancement of already achieved spells through spell tiers
 - Increasement of a Wizard's maximal mana
@@ -56,7 +58,7 @@ When talking about magic enhancement, what exactly is meant by the term "magic"?
 
 As a rookie wizard, some of these aspects are yet to be discovered. However, you should already be rather familiar with spells and spell tiers. <br>
 
-We still haven't mentioned **mana** yet. Mana is the standard term for **magical energy**. In fact, using a spell costs mana. The more powerful the spell, the more expensive manawise the spell. Also, a third form spell will be more expensive than a second form spell, itself more expensive than a first form spell. Every wizard has a mana gauge, and every gauge has a maximal capacity. In other words, the greater your mana gauge, the more spells you can cast. Additionally, mana regenerates with time. Regeneration speed is also something that can be improved. <br>
+We still haven't explained **mana** yet. Mana is the standard term for **magical energy**. In fact, using a spell costs mana. The more powerful the spell, the more expensive the spell manawise. Also, a third form spell will be more expensive than a second form spell, itself more expensive than a first form spell. Every wizard has a mana gauge, and every gauge has a maximal capacity. In other words, the greater your mana gauge, the more spells you can cast. Additionally, mana regenerates with time. Regeneration speed is also something that can be improved. <br>
 Following the same logic, each player has a life bar, indicating how many life points can be lost before the player definitively loses one life. Contrary to the mana bar, life can not be regenerated through time. However, healing spells exist to restore it. <br>
 
 Artifacts are objects that can be stored in any wizard's inventory. Each artifact has passive and/or active effects. Passive effects are effects that **don't** have any **direct** application. They include damaging bonuses for offensive spells, better mana regeneration, better speed or jumping abilities, and so on. Active effects are effects that **do** have one or several **direct** applications. They mostly include `fast spell casting` (the fact of casting a spell simply by interacting with the artifact, without composing any sequence) and other effects that are similar to spells, except that they don't exist as such.
