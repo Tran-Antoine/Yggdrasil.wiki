@@ -173,11 +173,22 @@ A specific area spherical in shape gets completely filled with water after a cer
 
 **Main attribute:** Water <br>
 **Aiming spell:** Yes <br>
-**Base sequence:** To be determined
+**Base sequence:** <br>
+| Water | Water | Wind |
+| ---   | ---   | ---- |
 
-**Tiers:** To be determined, but should include: size of the prison, slowness given to targetted entities, and one tier should add a current effect, propulsing the trapped entities in random directions inside the sphere.
+**Tiers:** <br>
+| Tier  | Effect        |
+|:-----:| ------------- |
+| 1     | Creates a prison, preventing players from using high motion spells |
+| 2     | Greater radius of prison |
+| 3     | Greater life span of the prison |
+| 4     | Greater radius of prison |
+| 5     | Greater life span of the prison |
+| 6     | Greater radius of prison |
+| 7     | Entities caught in the prison are applied a current |
 
-**Status: Not done**
+**Status: Done**
 ***
 
 ## Water wall
@@ -200,9 +211,31 @@ Throws a rock made of several falling blocks of stone in a specific direction. T
 **Main attribute:** Water <br>
 **Aiming spell:** Can be <br>
 **Base sequence:** To be determined <br>
-**Cancelled spells type:** Advanced movement spells <br>
+**Cancelled spells type:** high motion spells <br>
 
 **Tiers:** To be determined
+
+**Status: In progress**
+***
+
+## Freezing
+
+All water blocks near the caster become ice.
+
+**Main attribute:** Water <br>
+**Aiming spell:** No <br>
+**Base sequence:** To be determined <br>
+
+**Tiers:** <br>
+| Tier  | Effect        |
+|:-----:| ------------- |
+| 1     | Near water blocks temporarily become ice |
+| 2     | Greater icing time |
+| 3     | Greater range of blocks |
+| 4     | Entities near water are surrounded by ice |
+| 5     | Greater icing time |
+| 6     | Greater range of blocks |
+| 7     | Transformed blocks don't come back to liquid state |
 
 **Status: In progress**
 ***
