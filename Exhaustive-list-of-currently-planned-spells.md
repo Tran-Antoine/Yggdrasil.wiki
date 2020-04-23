@@ -118,7 +118,7 @@ Creates a tower made of dirt and grass. Depending on the level of the spell, the
 | 4     | The player can now look down, which will create the tower underneath him, propulsing him upwards |
 | 5     | Greater height for the tower |
 | 6     | The Spell is storable |
-| 7     | The spell can now be aimed |
+| 7     | The spell is an aiming spell |
 
 
 **Status: In progress**
