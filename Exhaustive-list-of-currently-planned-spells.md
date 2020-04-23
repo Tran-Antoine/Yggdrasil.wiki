@@ -105,9 +105,21 @@ Creates a tower made of dirt and grass. Depending on the level of the spell, the
 
 **Main attribute:** Earth <br>
 **Aiming spell:** Can be <br>
-**Base sequence:** To be determined
+**Base sequence:** <br>
+| Earth | Water | Earth |
+| ---   | ---   | ---   |
 
-**Tiers:** To be determined
+**Tiers:** <br>
+| Tier  | Effect        |
+|:-----:| ------------- |
+| 1     | Creates a tower made of dirt, in front of the player |
+| 2     | Greater radius for the tower |
+| 3     | Greater height for the tower |
+| 4     | The player can now look down, which will create the tower underneath him, propulsing him upwards |
+| 5     | Greater height for the tower |
+| 6     | The Spell is storable |
+| 7     | The spell can now be aimed |
+
 
 **Status: In progress**
 ***
