@@ -249,5 +249,5 @@ All water blocks near the caster become ice.
 | 6     | Greater range of blocks |
 | 7     | Transformed blocks don't come back to liquid state |
 
-**Status: In progress**
+**Status: Done**
 ***
