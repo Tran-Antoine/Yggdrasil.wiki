@@ -67,7 +67,35 @@ Once you're done with the logic of your spell, it is finally time to wrap it int
 
 ```java
 public class MySpellCaster extends AbstractSpellCaster {
+
+    @Override
+    protected Supplier<Spell> loadGenerator() {
+        return MySpell::new;
+    }
+
+    @Override
+    protected List<ElementType> loadSequence() {
+        return Arrays.asList(
+                ElementType.EARTH,
+                ElementType.WATER,
+                ElementType.FIRE
+        );
+    }
+
+    @Override
+    protected List<Integer> loadLocationRequiredTiers() {
+        return Arrays.asList(6, 7);
+    }
+
+    @Override
+    protected BiFunction<Float, Integer, Float> loadManaUsage() {
+        return YggdrasilMath.instantStandardPolynomialFunction(50);
+    }
 }
-
-
+```
+Let us break this down. <br>
+* `loadGenerator()` asks **how** to generate a spell, through a supplier
+* `loadSequence()` defines what sequence of elements must be performed to cast the spell
+* `loadLocationRequiredTiers()` is an optional function that defines which tiers require aiming, thus the `location` property. Every tier flagged with this property will cause the `SpellTriggerItem` to wait when the bow is clicked, until the arrow is thrown and reaches something, or is manually stopped mid-air by the player through another right click.
+* `loadManaUsage()` defines what the cost of the spell is, depending on how many ticks went by since the casting of the spell, and what tier the spell is cast with. `YggdrasilMath.instantStandardPolynomialFunction(float)` provides a standard cost that is only effective at `t=0` (that is, at the exact moment the spell is cast), and increases exponentially the higher the tier gets
 
