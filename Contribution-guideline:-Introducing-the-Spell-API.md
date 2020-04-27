@@ -61,6 +61,23 @@ Since it is usually unlikely that retrieving a property returns a `null` element
 Vector3d center = Optional.ofNullable(data.getPropertyMap.getProperty("location", Vector3d.class)).orElse(Vector3d.ZERO);
 ```
 
+Here is a quick example:
+
+```
+public class MyLauncher implements SpellLauncher<MyLauncher> {
+    
+    @Override
+    public LaunchResult commonLaunch(SpellCreationData<MyLauncher> data, Player caster) {
+        PropertyMap map = data.getPropertyMap();
+        String message = map.getProperty("message", String.class);
+        Vector3d position = Optional.ofNullable(map.getProperty("location", Vector3d.class)).orElse(caster.getPosition());
+        caster.sendMessage(Text.of(message));
+        caster.sendMessage(Text.of("Spell cast from location : " + position));
+        return LaunchResult.SUCCESS;
+    }
+}
+```
+
 ### The SpellCaster and AbstractSpellCaster classes
 
 Once you're done with the logic of your spell, it is finally time to wrap it into a `SpellCaster` that can, later on, be provided to a `MagicUser`. We recommend you create a new class that extends `AbstractSpellCaster`, which will allow you to define what spell is linked to it, what sequence is required, and what cost manawise the spell represents, depending on several factors, such as `tier` and `time`. Here is an example:
