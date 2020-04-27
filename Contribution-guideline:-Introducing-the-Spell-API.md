@@ -70,7 +70,8 @@ public class MyLauncher implements SpellLauncher<MyLauncher> {
     public LaunchResult commonLaunch(SpellCreationData<MyLauncher> data, Player caster) {
         PropertyMap map = data.getPropertyMap();
         String message = map.getProperty("message", String.class);
-        Vector3d position = Optional.ofNullable(map.getProperty("location", Vector3d.class)).orElse(caster.getPosition());
+        Vector3d position = Optional.ofNullable(map.getProperty("location", Vector3d.class))
+                                    .orElse(caster.getPosition());
         caster.sendMessage(Text.of(message));
         caster.sendMessage(Text.of("Spell cast from location : " + position));
         return LaunchResult.SUCCESS;
