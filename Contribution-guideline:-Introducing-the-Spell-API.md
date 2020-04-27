@@ -63,7 +63,7 @@ Vector3d center = Optional.ofNullable(data.getPropertyMap.getProperty("location"
 
 Here is a quick example:
 
-```
+```java
 public class MyLauncher implements SpellLauncher<MyLauncher> {
     
     @Override
