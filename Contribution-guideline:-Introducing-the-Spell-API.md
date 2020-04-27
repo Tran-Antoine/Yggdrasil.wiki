@@ -50,5 +50,24 @@ Null is returned if the property was not set. If you're unsure whether the prope
 ```java
 MyProperty property = data.getPropertyMap().getOrDefault("propertyName", new MyProperty());
 ```
+Make sure you use the fitting wrapper when retrieving a primitive value:
+```java
+int radius = data.getPropertyMap().getProperty("radius", Integer.class /*and not int.class*/)
+```
 
-One important aspect that has not been mentioned yet is the `position` property. You've certainly noticed that the Spellcaster item is a bow, and that some spells actually require the caster to throw an arrow to determine the location where the spell is to be summoned. That location is defined through an existing property named `position`, and corresponds to a Vector3d object. If the spell does not require any aiming, it's value is null.
+One important aspect that has not been mentioned yet is the `location` property. You've certainly noticed that the Spellcaster item is a bow, and that some spells actually require the caster to throw an arrow to determine the location where the spell is to be summoned. That location is defined through an existing property named `location`, and corresponds to a Vector3d object. If the spell does not require any aiming, its value is null. <br>
+Since it is usually unlikely that retrieving a property returns a `null` element, it was deliberately chosen not to use `Optional`s. In case you need them, you can always manually wrap the property:
+```java
+Vector3d center = Optional.ofNullable(data.getPropertyMap.getProperty("location", Vector3d.class)).orElse(Vector3d.ZERO);
+```
+
+### The SpellCaster and AbstractSpellCaster classes
+
+Once you're done with the logic of your spell, it is finally time to wrap it into a `SpellCaster` that can, later on, be provided to a `MagicUser`. We recommend you create a new class that extends `AbstractSpellCaster`, which will allow you to define what spell is linked to it, what sequence is required, and what cost manawise the spell represents, depending on several factors, such as `tier` and `time`. Here is an example:
+
+```java
+public class MySpellCaster extends AbstractSpellCaster {
+}
+
+
+
