@@ -55,12 +55,14 @@ Make sure you use the fitting wrapper when retrieving a primitive value:
 int radius = data.getPropertyMap().getProperty("radius", Integer.class /*and not int.class*/)
 ```
 
-One important aspect that has not been mentioned yet is the `location` property. You've certainly noticed that the Spellcaster item is a bow, and that some spells actually require the caster to throw an arrow to determine the location where the spell is to be summoned. That location is defined through an existing property named `location`, and corresponds to a Vector3d object. If the spell does not require any aiming, its value is null. <br>
+One important aspect that has not been mentioned yet is the `location` property. You've certainly noticed that the Spellcaster item is a bow, and that some spells actually require the caster to throw an arrow to determine the location where the spell is to be summoned. That location is **automatically** defined through an existing property named `location`, and corresponds to a Vector3d object. If the spell does not require any aiming, its value is null. <br>
 Since it is usually unlikely that retrieving a property returns a `null` element, it was deliberately chosen not to use `Optional`s. In case you need them, you can always manually wrap the property:
 ```java
 Vector3d center = Optional.ofNullable(data.getPropertyMap.getProperty("location", Vector3d.class)).orElse(Vector3d.ZERO);
 ```
 
+Along with `location`, there is another default property that can exploit: a `MagicUser` representing who cast the spell. Basically, `map.getProperty("caster", MagicUser.class).getUUID().equals(caster.getUniqueId())` will always be true.
+ 
 Here is a quick example:
 
 ```java
@@ -69,11 +71,13 @@ public class MyLauncher implements SpellLauncher<MyLauncher> {
     @Override
     public LaunchResult commonLaunch(SpellCreationData<MyLauncher> data, Player caster) {
         PropertyMap map = data.getPropertyMap();
-        String message = map.getProperty("message", String.class);
+        MagicUser user = map.getProperty("caster", MagicUser.class);
+        String message = map.getProperty("message", String.class); // This property MUST be set by one of your tiers. It isn't a default one
         Vector3d position = Optional.ofNullable(map.getProperty("location", Vector3d.class))
                                     .orElse(caster.getPosition());
         caster.sendMessage(Text.of(message));
         caster.sendMessage(Text.of("Spell cast from location : " + position));
+        caster.sendMessage(Text.of("User has access to the following spells : " + user.getSpells()));
         return LaunchResult.SUCCESS;
     }
 }
