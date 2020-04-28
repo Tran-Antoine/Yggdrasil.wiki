@@ -24,7 +24,7 @@ However, **beware**: you should never rely on any data coming from the player ob
 ### The SpellCreationData class
 
 More to the point, how do we actually set properties ? The answer is within the SpellCreationData object itself. <br>
-The latter handles a PropertyMap, that can be used to **set** and **retrieve** various data, linked with a name. For instance, most of the fireball spell tiers define an explosion radius. To do this, we add a "radius" property to the map, as following:
+The latter handles a PropertyMap, that can be used to **set** and **retrieve** various data, linked to a name. For instance, most of the fireball spell tiers define an explosion radius. To do this, we add a "radius" property to the map, as following:
 ```java
 data.setProperty("radius", 2);
 ```
