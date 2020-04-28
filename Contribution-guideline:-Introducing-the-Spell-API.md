@@ -72,8 +72,8 @@ public class MyLauncher implements SpellLauncher<MyLauncher> {
     public LaunchResult commonLaunch(SpellCreationData<MyLauncher> data, Player caster) {
         PropertyMap map = data.getPropertyMap();
         MagicUser user = map.getProperty("caster", MagicUser.class);
-        /* The 'message' property MUST be set by one of your tiers. It isn't a default one,
-           it's only there for the example */
+        /* The following 'message' property MUST be set by one of your tiers. It isn't a default 
+           one, it's there just for the example */
         String message = map.getProperty("message", String.class); 
         Vector3d position = Optional.ofNullable(map.getProperty("location", Vector3d.class))
                                     .orElse(caster.getPosition());
