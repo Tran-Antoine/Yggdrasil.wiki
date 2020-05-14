@@ -251,3 +251,27 @@ All water blocks near the caster become ice.
 
 **Status: Done**
 ***
+
+## Air bullet
+
+Throws a shulker bullet towards where the player looks.
+
+**Main attribute:** Air <br>
+**Aiming spell:** No <br>
+**Base sequence:** 
+| Air | Fire |
+| --- | ---  |
+
+**Tiers:** <br>
+| Tier  | Effect        |
+|:-----:| ------------- |
+| 1     | Throws a bullet. Its trajectory is flattened |
+| 2     | A tiny explosion is produced at the landing |
+| 3     | The bullet goes faster |
+| 4     | The spell is now storable and contains 2 charges |
+| 5     | The spell contains 3 charges |
+| 6     | 2 bullets are thrown |
+| 7     | 3 bullets are thrown |
+
+**Status: Done**
+***
